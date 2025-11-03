@@ -1,1 +1,1 @@
-Toto je můj první projekt v Gitu
+Už jsem v půlce úkolu
